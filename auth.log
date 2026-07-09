@@ -1,0 +1,20 @@
+Jul  9 06:12:01 servidor01 sshd[1201]: Accepted password for mila from 192.168.1.10 port 52311 ssh2
+Jul  9 06:15:44 servidor01 sshd[1245]: Failed password for root from 203.0.113.42 port 41022 ssh2
+Jul  9 06:15:47 servidor01 sshd[1245]: Failed password for root from 203.0.113.42 port 41022 ssh2
+Jul  9 06:15:51 servidor01 sshd[1245]: Failed password for root from 203.0.113.42 port 41022 ssh2
+Jul  9 06:16:02 servidor01 sshd[1250]: Failed password for admin from 203.0.113.42 port 41100 ssh2
+Jul  9 06:16:08 servidor01 sshd[1250]: Failed password for admin from 203.0.113.42 port 41100 ssh2
+Jul  9 07:02:33 servidor01 sshd[1391]: Accepted password for mila from 192.168.1.10 port 52400 ssh2
+Jul  9 07:45:12 servidor01 sshd[1477]: Failed password for invalid user teste from 198.51.100.7 port 33987 ssh2
+Jul  9 07:45:20 servidor01 sshd[1477]: Failed password for invalid user teste from 198.51.100.7 port 33987 ssh2
+Jul  9 08:01:55 servidor01 sshd[1502]: Failed password for root from 203.0.113.42 port 41230 ssh2
+Jul  9 08:02:01 servidor01 sshd[1502]: Failed password for root from 203.0.113.42 port 41230 ssh2
+Jul  9 08:02:09 servidor01 sshd[1502]: Failed password for root from 203.0.113.42 port 41230 ssh2
+Jul  9 08:02:15 servidor01 sshd[1502]: Failed password for root from 203.0.113.42 port 41230 ssh2
+Jul  9 08:30:00 servidor01 sshd[1600]: Accepted password for joao from 192.168.1.22 port 50122 ssh2
+Jul  9 09:11:47 servidor01 sshd[1688]: Failed password for mila from 192.168.1.10 port 52988 ssh2
+Jul  9 09:11:59 servidor01 sshd[1688]: Accepted password for mila from 192.168.1.10 port 52988 ssh2
+Jul  9 10:22:31 servidor01 sshd[1755]: Failed password for invalid user oracle from 198.51.100.7 port 34211 ssh2
+Jul  9 10:22:39 servidor01 sshd[1755]: Failed password for invalid user oracle from 198.51.100.7 port 34211 ssh2
+Jul  9 10:22:44 servidor01 sshd[1755]: Failed password for invalid user postgres from 198.51.100.7 port 34215 ssh2
+Jul  9 11:05:18 servidor01 sshd[1820]: Accepted publickey for joao from 192.168.1.22 port 50310 ssh2
